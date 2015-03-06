@@ -139,7 +139,7 @@ CommandLineInterface.Instance.SetValueList<List<string>> (arglist =>
 
 `AddOptionArray<T>` is similar to `AddOption<T>`. The action handler needs to be like `Action<T[]>`.
 
-To set a help text do something like this:
+**To set a help text do something like this:**
 ```c#
 CommandLineInterface.Instance.SetHelp (
     "awesome-foo", // program name
