@@ -6,7 +6,7 @@ without the need to save them to disk. Awesome, huh?
 
 
 ## Core Features
-* Create new classes on the flay with a simple, convenient API which is documented below
+* Create new classes on the fly with a simple, convenient API which is documented below
 * Classes can have methods with dynamic implementations
 * Classes can have properties of any type, even other dynamic generated classes
 * Properties and Methods can have CustomAttributes
