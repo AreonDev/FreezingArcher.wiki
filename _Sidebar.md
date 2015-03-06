@@ -17,3 +17,10 @@
 
 ***
 ### [Dynamic Class Builder](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder)
+* [Core Features](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder#core-features)
+* [Let's get started!](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder#lets-get-started)
+    * [I want to build a new class on the fly, with some properties](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder#i-want-to-build-a-new-class-on-the-fly-with-some-properties)
+    * [What about methods?](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder#what-about-methods)
+    * [What if I need to add Annotations / Attributes to some Properties?](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder#what-if-i-need-to-add-annotations--attributes-to-some-properties)
+
+***
