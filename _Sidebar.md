@@ -16,3 +16,4 @@
 * [Job Executer](https://github.com/fin-ger/FreezingArcher/wiki/Components#job-executer)
 
 ***
+### [Dynamic Class Builder](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder)
