@@ -266,7 +266,7 @@ If the config file is deleted it will be regenerated. If the config file is corr
 namespace FreezingArcher.Reflection
 ```
 `DynamicClassBuilder` is a really great helper to make static libraries more dynamic.
-What you can do is basically create new classes with properties, fields and methods on the fly, without the need to save them to disk. Want to know [more](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder)?
+What you can do is basically create new classes with properties, fields and methods on the fly, without the need to save them to disk. Want to know [[more|Dynamic-Class-Builder]]?
 
 ## Job Executer
 ```c#
