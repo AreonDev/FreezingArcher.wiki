@@ -37,6 +37,9 @@ Not available yet!
 ## Physics
 Not available yet!
 
+## Input Management
+The input manager needs an update. Further information will be added when the update is complete.
+
 ## Localization
 
 ## Messaging System
