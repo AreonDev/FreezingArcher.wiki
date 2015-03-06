@@ -1,4 +1,8 @@
-### Core Components
+### [Home](https://github.com/fin-ger/FreezingArcher/wiki)
+
+***
+
+### [Core Components](https://github.com/fin-ger/FreezingArcher/wiki/Components)
 * [Application Class](https://github.com/fin-ger/FreezingArcher/wiki/Components#application-class)
 * [Renderer](https://github.com/fin-ger/FreezingArcher/wiki/Components#renderer)
 * [Physics](https://github.com/fin-ger/FreezingArcher/wiki/Components#physics)
@@ -9,3 +13,5 @@
 * [Config File](https://github.com/fin-ger/FreezingArcher/wiki/Components#config-file)
 * [Dynamic Class Builder](https://github.com/fin-ger/FreezingArcher/wiki/Components#dynamic-class-builder)
 * [Job Executer](https://github.com/fin-ger/FreezingArcher/wiki/Components#job-executer)
+
+***
