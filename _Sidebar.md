@@ -11,7 +11,7 @@
 * [Messaging System](https://github.com/fin-ger/FreezingArcher/wiki/Components#messaging-system)
 * [Logger](https://github.com/fin-ger/FreezingArcher/wiki/Components#logger)
 * [Command Line Interface](https://github.com/fin-ger/FreezingArcher/wiki/Components#command-line-interface)
-* [Config File](https://github.com/fin-ger/FreezingArcher/wiki/Components#config-file)
+* [[Config File|Components#config-file]]
 * [[Dynamic Class Builder|Components#dynamic-class-builder]]
 * [Job Executer](https://github.com/fin-ger/FreezingArcher/wiki/Components#job-executer)
 
