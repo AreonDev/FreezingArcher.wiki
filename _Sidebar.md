@@ -1,5 +1,3 @@
-***
-
 ### [Home](https://github.com/fin-ger/FreezingArcher/wiki)
 ### [Core Components](https://github.com/fin-ger/FreezingArcher/wiki/Components)
 * [Application Class](https://github.com/fin-ger/FreezingArcher/wiki/Components#application-class)
