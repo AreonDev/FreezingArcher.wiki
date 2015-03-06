@@ -12,7 +12,7 @@
 * [Logger](https://github.com/fin-ger/FreezingArcher/wiki/Components#logger)
 * [Command Line Interface](https://github.com/fin-ger/FreezingArcher/wiki/Components#command-line-interface)
 * [Config File](https://github.com/fin-ger/FreezingArcher/wiki/Components#config-file)
-* [Dynamic Class Builder](https://github.com/fin-ger/FreezingArcher/wiki/Components#dynamic-class-builder)
+* [[Dynamic Class Builder|Components#dynamic-class-builder]]
 * [Job Executer](https://github.com/fin-ger/FreezingArcher/wiki/Components#job-executer)
 
 ***
