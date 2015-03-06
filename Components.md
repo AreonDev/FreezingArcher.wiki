@@ -135,6 +135,25 @@ CommandLineInterface.Instance.SetValueList<List<string>> (arglist =>
 * `FILES` is the text displayed for the meta value in the help message.
 * `6` is maximum amount of `FILES` to appear. The parser would abort with an error if there were more than `6` files given. When set to `-1` (default) the amount of arguments is infinite.
 
+`AddOptionList<T>` is similar to `AddOption<T>`. The generic type parameter has to be of the type `System.Collections.IList`.
+
+`AddOptionArray<T>` is similar to `AddOption<T>`. The action handler needs to be like `Action<T[]>`.
+
+To set a help text do something like this:
+```c#
+CommandLineInterface.Instance.SetHelp (
+    "awesome-foo", // program name
+    "v2.1.4",      // version
+    "Darth Vader", // author(s)
+    2015,          // year
+    'h',           // short name
+    "help",        // long name
+    true,          // additional new line after every option
+    true,          // add dashes to options
+    null,          // IEnumerable<string> lines to appear before options list
+    null           // IEnumerable<string> lines to appear after options list
+);
+```
 ## Config File
 
 ## Dynamic Class Builder
