@@ -13,16 +13,29 @@ using FreezingArcher.Core;
 Application.Instance = new Application ("my app name", commandlineArgs);
 Application.Instance.Init ();    // initialize application and components
 Application.Instance.Load ();    // load resources
-MyEpicClass.DoAwesomeStuff ();   // do awesome stuff
+MyEpicClassDoesAwesomeStuff ();  // do awesome stuff
 Application.Instance.Run ();     // run the application - won't return until the application is closed.
 Application.Instance.Destroy (); // cleanup resources, etc.
 ```
 
-There are also some `Application.Create (...)` function. You shall not use those as they are [`#evil`](http://www.emacswiki.org/emacs/Evil?interface=en).
+As an alternative you may create your own application instance and manage it by yourself:
+```c#
+using FreezingArcher.Core;
+
+Application myapp = new Application ("my app name", commandlineArgs);
+myapp.Init ();    // initialize application and components
+myapp.Load ();    // load resources
+AwesomeStuff ();  // do awesome stuff
+myapp.Run ();     // run the application - won't return until the application is closed.
+myapp.Destroy (); // cleanup resources, etc.
+```
+There are also some `Application.Create (...)` functions. You shall not use them as they are [`#evil`](http://www.emacswiki.org/emacs/Evil?interface=en).
 
 ## Renderer
+Not available yet!
 
 ## Physics
+Not available yet!
 
 ## Localization
 
