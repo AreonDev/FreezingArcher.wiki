@@ -3,4 +3,4 @@
 
 Welcome to the FreezingArcher wiki!
 
-Have a look at [Components](../Components/) for documentation and examples of the framework core components.
+Have a look at [Components](https://github.com/fin-ger/FreezingArcher/wiki/Components) for documentation and examples of the framework core components.
