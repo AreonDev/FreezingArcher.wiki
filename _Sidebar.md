@@ -6,6 +6,7 @@
 * [Application Class](https://github.com/fin-ger/FreezingArcher/wiki/Components#application-class)
 * [Renderer](https://github.com/fin-ger/FreezingArcher/wiki/Components#renderer)
 * [Physics](https://github.com/fin-ger/FreezingArcher/wiki/Components#physics)
+* [Input Management](https://github.com/fin-ger/FreezingArcher/wiki/Components#input-management)
 * [Localization](https://github.com/fin-ger/FreezingArcher/wiki/Components#localization)
 * [Messaging System](https://github.com/fin-ger/FreezingArcher/wiki/Components#messaging-system)
 * [Logger](https://github.com/fin-ger/FreezingArcher/wiki/Components#logger)
