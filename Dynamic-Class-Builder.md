@@ -40,3 +40,50 @@ var instance = Activator.CreateInstance(type);
 
 So there is the instance of our newly created type. 
 Pretty straightforward, hm?
+
+### What about methods?
+
+What you do:
+* Create a new Method-object
+* Attach it to your previously created class builder
+* Create your type
+
+```c#
+Func<object, string, int> implementation = (instance,str) => 
+{
+    Console.WriteLine(instance);
+    return str.Length;
+};
+var method = new Method("DoFoo", implementation);
+classBuilder.AddMethod(method);
+```
+
+The dynamic class builder will analyze the signature of your given implementation, create a new method, save the delegate into a static field, and add a call to the given implementation. 
+
+Looks easy? It is!
+
+
+### What if I need to add Annotations / Attributes to some Properties?
+
+Now it's a bit complicated. As you might know, Attributes in C# can be initialized using 3 different ways:
+* via Constructor
+* via so called "Named Properties"
+* via "Named Fields"
+
+Our Attribute abstraction supports all 3 ways in a convenient way. 
+What you do:
+* Create an Attribute object
+* Call the "CallConstructor" method, as you would call the constructor of the attribute
+* Add NamedParameters via the "AddNamedParameters" method
+* Add the Attributes in the parameters of Properties or Methods
+
+```c#
+var attrib = new Attribute(typeof(YourAttribute));
+attrib.CallConstructor("string", 1); //call constructor with string and int
+attrib.AddNamedParameters(new Pair<string,object>("Required", true));
+var property = new Property("PropertyName", typeof(int), attrib); 
+classBuilder.AddProperty(property);
+var type = classBuilder.CreateType();
+```
+
+Warning: null-values in constructor parameters are currently not supported.
