@@ -1,26 +1,26 @@
-### [Home](https://github.com/fin-ger/FreezingArcher/wiki)
-* [Quickstart](https://github.com/fin-ger/FreezingArcher/wiki#quickstart)
+### [[Home|Home]]
+* [[Quickstart|Home#quickstart]]
 
 ***
-### [Core Components](https://github.com/fin-ger/FreezingArcher/wiki/Components)
-* [Application Class](https://github.com/fin-ger/FreezingArcher/wiki/Components#application-class)
-* [Renderer](https://github.com/fin-ger/FreezingArcher/wiki/Components#renderer)
-* [Physics](https://github.com/fin-ger/FreezingArcher/wiki/Components#physics)
-* [Input Management](https://github.com/fin-ger/FreezingArcher/wiki/Components#input-management)
-* [Localization](https://github.com/fin-ger/FreezingArcher/wiki/Components#localization)
-* [Messaging System](https://github.com/fin-ger/FreezingArcher/wiki/Components#messaging-system)
-* [Logger](https://github.com/fin-ger/FreezingArcher/wiki/Components#logger)
-* [Command Line Interface](https://github.com/fin-ger/FreezingArcher/wiki/Components#command-line-interface)
+### [[Core Components|Components]]
+* [[Application Class|Components#application-class]]
+* [[Renderer|Components#renderer]]
+* [[Physics|Components#physics]]
+* [[Input Management|Components#input-management]]
+* [[Localization|Components#localization]]
+* [[Messaging System|Components#messaging-system]]
+* [[Logger|Components#logger]]
+* [[Command Line Interface|Components#command-line-interface]]
 * [[Config File|Components#config-file]]
-* [[Dynamic Class Builder|Components#dynamic-class-building]]
-* [Job Executer](https://github.com/fin-ger/FreezingArcher/wiki/Components#job-executer)
+* [[Dynamic Class Building|Components#dynamic-class-building]]
+* [[Job Executer|Components#job-executer]]
 
 ***
-### [Dynamic Class Builder](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder)
-* [Core Features](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder#core-features)
-* [Let's get started!](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder#lets-get-started)
-    * [I want to build a new class on the fly, with some properties](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder#i-want-to-build-a-new-class-on-the-fly-with-some-properties)
-    * [What about methods?](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder#what-about-methods)
-    * [What if I need to add Annotations / Attributes to some Properties?](https://github.com/fin-ger/FreezingArcher/wiki/Dynamic-Class-Builder#what-if-i-need-to-add-annotations--attributes-to-some-properties)
+### [[Dynamic Class Builder|Dynamic-Class-Builder]]
+* [[Core Features|Dynamic-Class-Builder#core-features]]
+* [[Let's get started!|Dynamic-Class-Builder#lets-get-started]]
+    * [[I want to build a new class on the fly, with some properties|Dynamic-Class-Builder#i-want-to-build-a-new-class-on-the-fly-with-some-properties]]
+    * [[What about methods?|Dynamic-Class-Builder#what-about-methods]]
+    * [[What if I need to add Annotations / Attributes to some Properties?|Dynamic-Class-Builder#what-if-i-need-to-add-annotations--attributes-to-some-properties]]
 
 ***
