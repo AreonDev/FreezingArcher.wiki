@@ -261,7 +261,7 @@ ConfigManager.Instance.SaveAll ();
 
 If the config file is deleted it will be regenerated. If the config file is corrupted or options are missing the program will leave the file as is. To repair it delete the file and start the application. The default values will appear in the config file.
 
-## Dynamic Class Builder
+## Dynamic Class Building
 ```c#
 namespace FreezingArcher.Reflection
 ```
