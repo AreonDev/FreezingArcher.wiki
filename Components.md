@@ -89,6 +89,9 @@ Logger.Log.AddLogEntry (LogLevel.Debug, "AwesomeModule", "The awesome module has
 It is possible to set the log level of the logger via `Logger.Log.SetLogLevel (LogLevel level)`. However you may use the command line or the config file to set the log level. Otherwise those mechanism won't have any effect on the log level any more.
 
 ## Command Line Interface
+```c#
+namespace FreezingArcher.Configuration
+```
 The command line interface is used to pass non persistent information to the program. It can be used to override conigs from the config file.
 
 **Command line argument like `-e|--example VALUE` can be created like this:**
@@ -155,6 +158,9 @@ CommandLineInterface.Instance.SetHelp (
 );
 ```
 ## Config File
+```c#
+namespace FreezingArcher.Configuration
+```
 The `Application` is able to store and load settings in an `INI` config file. The config files are managed by the `ConfigManager`. New config files should be added to it. The `ConfigManager` sends `ConfigManagerItemAdded` and `ConfigManagerItemRemoved` messages through the `MessageManager`.
 
 **Create a new config file:**
@@ -200,5 +206,32 @@ ConfigManager.Instance.SaveAll ();
 If the config file is deleted it will be regenerated. If the config file is corrupted or options are missing the program will leave the file as is. To repair it delete the file and start the application. The default values will appear in the config file.
 
 ## Dynamic Class Builder
+To appear...
 
 ## Job Executer
+```c#
+namespace FreezingArcher.Core
+```
+The `JobExecuter` executes jobs of type `Action`. This can either be done in a sequential, single threaded way or in a parallel, multi threaded way. The job executer handles a `NeedsReexec` event if a job needs to be executed again for some reason.
+
+**Example:**
+```c#
+List<Action> jobs = new List<Action> ();
+// add jobs
+...
+
+exec = new JobExecuter ();
+exec.InsertJobs (jobs);
+// handle if the job executer recognizes that some jobs need to be executed again
+exec.DoReexec += () => { ExecAgain = true; };
+exec.ExecJobsParallel (Environment.ProcessorCount);
+...
+
+while (run)
+{
+    ...
+    if (ExecAgain)
+        exec.ExecJobsParallel (Environment.ProcessorCount);
+    ...
+}
+```
