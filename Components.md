@@ -261,6 +261,12 @@ ConfigManager.Instance.SaveAll ();
 
 If the config file is deleted it will be regenerated. If the config file is corrupted or options are missing the program will leave the file as is. To repair it delete the file and start the application. The default values will appear in the config file.
 
+## Object Recycling
+```c#
+namespace FreezingArcher.Core
+```
+To reduce or prevent garbage collections we introduced an all new technique (which is not this new, but anyway, it's great!). Want to know [[more|Object-recycling-and-fast-comparisons]]?
+
 ## Dynamic Class Building
 ```c#
 namespace FreezingArcher.Reflection
