@@ -41,8 +41,9 @@ Not available yet!
 ```c#
 namespace FreezingArcher.Audio
 ```
-`FreezingArcher` ships with a simple interface for audio playback. `Source`s and `Sound`s may be loaded and created only with the `AudioManager` before `Application.Init` or during `Application.Run`.
-**Loading `Sound`s and creating `Source`s:**
+`FreezingArcher` ships with a simple interface for audio playback. `Sources` and `Sounds` may be loaded and created only with the `AudioManager` before `Application.Init` or during `Application.Run`.
+
+**Loading a `Sound` and creating a `Source`:**
 ```c#
 using FreezingArcher.Audio;
 using Pencil.Gaming.MathUtils;
