@@ -12,6 +12,7 @@
 * [[Logger|Components#logger]]
 * [[Command Line Interface|Components#command-line-interface]]
 * [[Config File|Components#config-file]]
+* [[Object Recycling|Components#object-recycling]]
 * [[Dynamic Class Building|Components#dynamic-class-building]]
 * [[Job Executer|Components#job-executer]]
 
