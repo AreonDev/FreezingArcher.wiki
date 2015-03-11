@@ -6,6 +6,7 @@
 * [[Application Class|Components#application-class]]
 * [[Renderer|Components#renderer]]
 * [[Physics|Components#physics]]
+* [[Sound|Components#sound]]
 * [[Input Management|Components#input-management]]
 * [[Localization|Components#localization]]
 * [[Messaging System|Components#messaging-system]]
