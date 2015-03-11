@@ -24,3 +24,7 @@
     * [[What if I need to add Annotations / Attributes to some Properties?|Dynamic-Class-Builder#what-if-i-need-to-add-annotations--attributes-to-some-properties]]
 
 ***
+### [[Object recycling and fast comparisons|Object-recycling-and-fast-comparisons]]
+* [[Object Recycling|Object-recycling-and-fast-comparisons#object-recycling]]
+
+***
