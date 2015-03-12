@@ -41,7 +41,7 @@ Not available yet!
 ```c#
 namespace FreezingArcher.Audio
 ```
-`FreezingArcher` ships with a simple interface for audio playback. `Sources` and `Sounds` may be loaded and created only with the `AudioManager` before `Application.Init` or during `Application.Run`.
+`FreezingArcher` ships with a simple interface for audio playback. `Sources` and `Sounds` may be loaded and created only with the `AudioManager` after the `Application` constructor.
 
 **Loading a `Sound` and creating a `Source`:**
 ```c#
