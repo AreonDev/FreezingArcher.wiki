@@ -2,9 +2,11 @@
 This page should give you some examples on how to use the core components.
 
 ## Application Class
+
 ```c#
 namespace FreezingArcher.Core
 ```
+
 The application holds and creates a window, a game, a message manager and an input manager. Furthermore the application initializes all global components, manages initialization and loading of resources. The application has a global static `Instance` field. This is where a global application instance is stored. To create an application do something like this:
 
 ```c#
@@ -19,6 +21,7 @@ Application.Instance.Destroy (); // cleanup resources, etc.
 ```
 
 As an alternative you may create your own application instance and manage it by yourself:
+
 ```c#
 using FreezingArcher.Core;
 
@@ -29,6 +32,7 @@ AwesomeStuff ();  // do awesome stuff
 myapp.Run ();     // run the application - won't return until the application is closed.
 myapp.Destroy (); // cleanup resources, etc.
 ```
+
 There are also some `Application.Create (...)` functions. You shall not use them as they are [`#evil`](http://www.emacswiki.org/emacs/Evil?interface=en).
 
 ## Renderer
@@ -38,12 +42,15 @@ Not available yet!
 Not available yet!
 
 ## Sound
+
 ```c#
 namespace FreezingArcher.Audio
 ```
+
 `FreezingArcher` ships with a simple interface for audio playback. `Sources` and `Sounds` may be loaded and created only with the `AudioManager` after the `Application` constructor.
 
 **Loading a `Sound` and creating a `Source`:**
+
 ```c#
 using FreezingArcher.Audio;
 using Pencil.Gaming.MathUtils;
@@ -59,16 +66,20 @@ s.Position = new Vector3 (-1, 4, 1);
 ...
 AudioManager.PlaySource ("bunny");
 ```
+
 For a detailed description on how the properties and methods of the `Sound` (`ALBuffer`), `Source` (`ALSource`) and `Listener` (`ALListener`) work have a look at the [OpenAL Specifications](http://www.openal.org/documentation/openal-1.1-specification.pdf).
 
 ## Input Management
 The input manager needs an update. Further information will be added when the update is complete.
 
 ## Localization
+
 ```c#
 namespace FreezingArcher.Localization
 ```
+
 The localizer is used to localize strings by locale. A `Localizer` holds multiple instances of a `LocalizationData`. A `LocalizationData` is associated with a locale. The currently supported locales are `en_US` and `de_DE`. The `LocalizationData` stores the actual strings used for localization. Each localization has a parent locale. If a string is not available in a locale the one from the parent will be selected. The locale specific strings are parsed from xml files stored in the `Localization/` folder of the output directory. The structure of the xml is like this:
+
 ```xml
 <!-- The parent attribute is optional -->
 <locale parent="en_US">
@@ -77,11 +88,13 @@ The localizer is used to localize strings by locale. A `Localizer` holds multipl
 ```
 
 Get a string from the localizer with the current locale:
+
 ```c#
 Console.WriteLine (Localizer.Instance.GetValueForName ("awesome_text"));
 ```
 
 Set the current locale:
+
 ```c#
 Localizer.Instance.CurrentLocale = LocaleEnum.de_DE;
 ```
@@ -89,12 +102,15 @@ Localizer.Instance.CurrentLocale = LocaleEnum.de_DE;
 If the locale changes an `UpdateLocale` message will be send via the message manager.
 
 ## Messaging System
+
 ```c#
 namespace FreezingArcher.Messaging
 ```
+
 The messaging system is used to communicate between the components. The `MessageManager` manages the communication.
 
 **Example usage:**
+
 ```c#
 class ItemProducedMessage : IMessage
 {
@@ -147,10 +163,13 @@ class Consumer : IMessageConsumer
 ```
 
 ## Logger
+
 ```c#
 namespace FreezingArcher.Output
 ```
+
 The logger is used for logging messages to the console and to a logfile located in the output directory. You may not use `Console.Write...` for command line output. Instead use the logger as the logger is aware of log levels and writes the output to a file. Additionally the logger runs in an extra thread. Therefore the game performance is not affected when producing a high amount of log lines. To add a log line do something like this:
+
 ```c#
 Logger.Log.AddLogEntry (LogLevel.Debug, "AwesomeModule", "The awesome module has reached an awesomeness of {0}!", awesomeness);
 ```
@@ -169,12 +188,15 @@ Logger.Log.AddLogEntry (LogLevel.Debug, "AwesomeModule", "The awesome module has
 It is possible to set the log level of the logger via `Logger.Log.SetLogLevel (LogLevel level)`. However you may use the command line or the config file to set the log level. Otherwise those mechanism won't have any effect on the log level any more.
 
 ## Command Line Interface
+
 ```c#
 namespace FreezingArcher.Configuration
 ```
+
 The command line interface is used to pass non persistent information to the program. It can be used to override conigs from the config file.
 
 **Command line argument like `-e|--example VALUE` can be created like this:**
+
 ```c#
 CommandLineInterface.Instance.AddOption<int> (my_int =>
 {
@@ -198,6 +220,7 @@ CommandLineInterface.Instance.AddOption<int> (my_int =>
     }
 }, 'e', "example", "Check it out, an awesome example!", "INT", true, 3);
 ```
+
 * The `Action<int>` is the function which is called when this option was successfully parsed and data is available.
 * `e` is the short name of the option accessible with the `-`.
 * `example` is the long name of the option accessible with the `--`.
@@ -207,6 +230,7 @@ CommandLineInterface.Instance.AddOption<int> (my_int =>
 * `3` describes the default value if an invalid value or nothing is given.
 
 **To receive arguments not passed with an option like `appname val1 val2 val3 ...` do:**
+
 ```c#
 CommandLineInterface.Instance.SetValueList<List<string>> (arglist =>
 {
@@ -214,6 +238,7 @@ CommandLineInterface.Instance.SetValueList<List<string>> (arglist =>
         Console.WriteLine (arg);
 }, "FILES", 6);
 ```
+
 * The `Action<List<string>>` is the function which is called when the arguments were successfully parsed and data is available. The generic type parameter has to be of the type `System.Collections.IList`.
 * `FILES` is the text displayed for the meta value in the help message.
 * `6` is maximum amount of `FILES` to appear. The parser would abort with an error if there were more than `6` files given. When set to `-1` (default) the amount of arguments is infinite.
@@ -223,6 +248,7 @@ CommandLineInterface.Instance.SetValueList<List<string>> (arglist =>
 `AddOptionArray<T>` is similar to `AddOption<T>`. The action handler needs to be like `Action<T[]>`.
 
 **To set a help text do something like this:**
+
 ```c#
 CommandLineInterface.Instance.SetHelp (
     "awesome-foo", // program name
@@ -237,13 +263,17 @@ CommandLineInterface.Instance.SetHelp (
     null           // IEnumerable<string> lines to appear after options list
 );
 ```
+
 ## Config File
+
 ```c#
 namespace FreezingArcher.Configuration
 ```
+
 The `Application` is able to store and load settings in an `INI` config file. The config files are managed by the `ConfigManager`. New config files should be added to it. The `ConfigManager` sends `ConfigManagerItemAdded` and `ConfigManagerItemRemoved` messages through the `MessageManager`.
 
 **Create a new config file:**
+
 ```c#
 using System.Collections.Generic;
 using FreezingArcher.Configuration;
@@ -267,16 +297,19 @@ ConfigManager.Instance.Add (new ConfigFile (myconfig.A, myconfig.B, messageManag
 The `ConfigFile` sends `ConfigFileSaved` and `ConfigFileValueSet` messages through the `MessageManager`.
 
 **Read from config file:**
+
 ```c#
 ConfigManager.Instance["myconfig"].GetInteger ("section2", "awesomeness");
 ```
 
 **Write to config file:**
+
 ```c#
 ConfigManager.Instance["myconfig"].SetInteger ("section2", "awesomeness", 77);
 ```
 
 **Save config:**
+
 ```c#
 ConfigManager.Instance["myconfig"].Save ();
 // OR
@@ -286,25 +319,32 @@ ConfigManager.Instance.SaveAll ();
 If the config file is deleted it will be regenerated. If the config file is corrupted or options are missing the program will leave the file as is. To repair it delete the file and start the application. The default values will appear in the config file.
 
 ## Object Recycling
+
 ```c#
 namespace FreezingArcher.Core
 ```
+
 To reduce or prevent garbage collections we introduced an all new technique (which is not this new, but anyway, it's great!). Want to know [[more|Object-recycling-and-fast-comparisons]]?
 
 ## Dynamic Class Building
+
 ```c#
 namespace FreezingArcher.Reflection
 ```
+
 `DynamicClassBuilder` is a really great helper to make static libraries more dynamic.
 What you can do is basically create new classes with properties, fields and methods on the fly, without the need to save them to disk. Want to know [[more|Dynamic-Class-Builder]]?
 
 ## Job Executer
+
 ```c#
 namespace FreezingArcher.Core
 ```
+
 The `JobExecuter` executes jobs of type `Action`. This can either be done in a sequential, single threaded way or in a parallel, multi threaded way. The job executer handles a `NeedsReexec` event if a job needs to be executed again for some reason.
 
 **Example:**
+
 ```c#
 List<Action> jobs = new List<Action> ();
 // add jobs
@@ -325,3 +365,4 @@ while (run)
     ...
 }
 ```
+

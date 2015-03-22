@@ -6,6 +6,7 @@ without the need to save them to disk. Awesome, huh?
 
 
 ## Core Features
+
 * Create new classes on the fly with a simple, convenient API which is documented below
 * Classes can have methods with dynamic implementations
 * Classes can have properties of any type, even other dynamic generated classes
@@ -16,6 +17,7 @@ without the need to save them to disk. Awesome, huh?
 ### I want to build a new class on the fly, with some properties. 
 
 What you do:
+
 * Create some Property-objects
 * Create a dynamic class builder object
 * Attach the properties to the class builder
@@ -44,6 +46,7 @@ Pretty straightforward, hm?
 ### What about methods?
 
 What you do:
+
 * Create a new Method-object
 * Attach it to your previously created class builder
 * Create your type
@@ -66,12 +69,14 @@ Looks easy? It is!
 ### What if I need to add Annotations / Attributes to some Properties?
 
 Now it's a bit complicated. As you might know, Attributes in C# can be initialized using 3 different ways:
+
 * via Constructor
 * via so called "Named Properties"
 * via "Named Fields"
 
 Our Attribute abstraction supports all 3 ways in a convenient way. 
 What you do:
+
 * Create an Attribute object
 * Call the "CallConstructor" method, as you would call the constructor of the attribute
 * Add NamedParameters via the "AddNamedParameters" method
@@ -86,4 +91,5 @@ classBuilder.AddProperty(property);
 var type = classBuilder.CreateType();
 ```
 
-Warning: null-values in constructor parameters are currently not supported.
+> Warning: null-values in constructor parameters are currently not supported.
+

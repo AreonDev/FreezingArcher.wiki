@@ -18,6 +18,7 @@ public class MySuperAwesomeGameObject : FAObject
 ```
 
 We note the following things:
+
 * You inherit from FAObject
 * Every class which inherits from FAObject !must! have the TypeIdentifier Attribute.
  * In our library this is achieved by the post-processor at compile-time
@@ -25,6 +26,7 @@ We note the following things:
  * Any other initializations should be done in Init() or so
 
 So let's go on:
+
 ```c#
 var objectManager = new ObjectManager();
 var gameObject1 = objectManager.CreateOrRecycle<MySuperAwesomeGameObject>(1);
@@ -48,6 +50,7 @@ gameObject3.Destroy();
 ```
 
 Important:
+
 * by calling Destroy you should clean all fields, properties, etc. as later callers will get the same physical object
 * you replace all calls to new() by objectManager.CreateOrRecycle
 * objectManager is thread-safe
