@@ -54,3 +54,9 @@ Important:
 * by calling Destroy you should clean all fields, properties, etc. as later callers will get the same physical object
 * you replace all calls to new() by objectManager.CreateOrRecycle
 * objectManager is thread-safe
+
+## Currently used type identifiers
+
+| Type                                           | Value |
+|------------------------------------------------|-------|
+| `FreezingArcher.DataStructures.Graphs.Node<T>` | `0`   |
