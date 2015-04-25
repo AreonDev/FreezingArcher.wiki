@@ -60,3 +60,4 @@ Important:
 | Type                                           | Value |
 |------------------------------------------------|-------|
 | `FreezingArcher.DataStructures.Graphs.Node<T>` | `0`   |
+| `FreezingArcher.DataStructures.Graphs.Edge<T>` | `1`   |
