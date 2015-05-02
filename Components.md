@@ -21,6 +21,14 @@ This section gives an overview on how to play sounds in FreezingArcher.
 
 This section is describing the principals of the the input management and how it works.
 
+## [[Update Management|Update-Management]]
+
+This section describes how to periodically update your data.
+
+## [[Data Structures|Data-Structures]]
+
+This section deals with the data structures included in FreezingArcher.
+
 ## [[Localization|Localization]]
 
 Want to localize your game? Here is how!
