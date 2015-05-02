@@ -2,7 +2,7 @@
 namespace FreezingArcher.DataStructures
 ```
 
-The FreezingArcher framework ships with its own data structures including the `ReadOnlyList`, graphs and trees.#
+The FreezingArcher framework ships with its own data structures including the `ReadOnlyList`, graphs and trees.
 
 ## Read only list
 
