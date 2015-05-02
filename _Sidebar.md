@@ -10,6 +10,7 @@
     * [[Loading a `Sound` and creating a `Source`|Sound#loading-a-Sound-and-creating-a-Source]]
 * [[Input Management|Input-Management]]
 * [[Update Management|Update-Management]]
+* [[Data Structures|Data-Structures]]
 * [[Localization|Localization]]
 * [[Messaging System|Messaging-System]]
     * [[Example Usage|Messaging-System#example-usage]]
