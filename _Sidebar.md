@@ -19,7 +19,7 @@
     * [[Create a new config file|Config-File#create-a-new-config-file]]
     * [[Read from config file|Config-File#read-from-config-file]]
     * [[Write to config file|Config-File#write-to-config-file]]
-    * [[Save config#save-config]]
+    * [[Save config|Config-File#save-config]]
 * [[Object Recycling|Object-recycling-and-fast-comparisons]]
     * [[Object recycling|Object-recycling-and-fast-comparisons#object-recycling]]
 * [[Dynamic Class Building|Dynamic-Class-Builder]]
